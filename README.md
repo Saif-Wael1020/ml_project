@@ -51,13 +51,3 @@ streamlit run gui/app.py
 
 Inputs to try in each tab and their expected predictions are in [gui/test_examples.md](gui/test_examples.md).
 
-## Team
-
-| Name | ID | Work |
-|---|---|---|
-| سيف الدين وائل محمود محمد | 212400510 | Team leader, GitHub repository, GUI (Streamlit) |
-| أحمد أشرف عبد الفتاح أحمد | 212231109 | Part A: EDA, preprocessing, Linear Regression, KNN, Voting |
-| زياد محمد عبدالرحيم سالم | 212400927 | Part B: image loading, preprocessing, Logistic Regression, KNN |
-| احمد جميل يحي توفيق | 212130038 | Part B: K-Means, results and discussion |
-| محمود هيثم محمود | 212400767 | Part C: text cleaning, TF-IDF, Logistic Regression, Linear SVM |
-| أدهم سامر هيثم والي | 212401940 | Report, GUI test examples |
